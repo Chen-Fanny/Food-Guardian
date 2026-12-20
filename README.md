@@ -7,7 +7,10 @@
 [![Framework](https://img.shields.io/badge/UI-Streamlit-red.svg)](https://streamlit.io/)
 [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](LICENSE)
 
+## 🔗 專題相關連結
 proposal yt連結:https://youtu.be/osOEFfAaMqM?si=6QalsSItzezyGK8t
+streamlit app連結:https://food-guardian-jy3jlwqttkdxcjyvgkogmm.streamlit.app/
+final demo yt連結:
 
 ## 📌 目錄
 
