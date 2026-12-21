@@ -11,7 +11,7 @@
 - [Proposal 提案影片](https://youtu.be/osOEFfAaMqM)
 - [Food Guardian 線上系統展示（Streamlit）](https://food-guardian-jy3jlwqttkdxcjyvgkogmm.streamlit.app/)
 
-- [final demo yt連結](https://youtu.be/AMYFjMCZXpE)
+- [final demo yt連結](https://youtu.be/HTZWEdd12Bk)
 
 ## 📌 目錄
 
