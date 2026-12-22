@@ -1,0 +1,12 @@
+﻿case_id,model,recipe,predicted,actual,correct
+MUL-01,FoodGuardian,高麗菜炒蛋,1,1,1
+MUL-01,FoodGuardian,番茄炒蛋,0,0,1
+MUL-01,FoodGuardian,番茄蔬菜湯,0,0,1
+MUL-01,FoodGuardian,菠菜炒蛋,0,0,1
+MUL-01,FoodGuardian,牛奶燕麥粥,0,0,1
+MUL-03,FoodGuardian,高麗菜炒蛋,1,1,1
+MUL-03,FoodGuardian,番茄炒蛋,0,0,1
+MUL-03,FoodGuardian,番茄蔬菜湯,0,0,1
+MUL-05,FoodGuardian,高麗菜炒蛋,1,1,1
+MUL-05,FoodGuardian,番茄炒蛋,0,0,1
+MUL-05,FoodGuardian,番茄蔬菜湯,0,0,1
